@@ -1,0 +1,30 @@
+{
+  "name": "linear-cli",
+  "version": "1.0.0",
+  "description": "Terminal client for Linear issue tracking — list, create, update, assign, and comment on issues from the command line.",
+  "main": "src/index.js",
+  "bin": {
+    "linear-cli": "./src/index.js",
+    "lncli": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "linear",
+    "issues",
+    "cli",
+    "project-management",
+    "terminal",
+    "developer-tools"
+  ],
+  "author": "DarnOsint",
+  "license": "MIT",
+  "dependencies": {
+    "@linear/sdk": "^26.0.0",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  }
+}
